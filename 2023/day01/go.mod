@@ -1,6 +1,6 @@
 module 2023/day01
 
-go 1.21.4
+go 1.25.0
 
 replace aoc/2023/utils => ../utils
 
